@@ -8,3 +8,5 @@
 ### 个人网址制作
 - 网页的构成
 - 使用Bootstrap的资源库制作个人介绍页
+
+<img src="https://user-images.githubusercontent.com/8896124/30044182-61ee94c6-922e-11e7-8181-10122681a1d9.gif" class="img-fluid" alt="Responsive image" width=50%>
