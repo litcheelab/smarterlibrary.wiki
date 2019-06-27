@@ -9,7 +9,7 @@ IFTTT是If this then that的缩写，IFTTT机器是指一个以单片机主控�
 
 主控板（microcontroller）是机器进行思考的单元，它对收集到的环境的信息进行处理，然后使用自己的制动器对环境施加影响。
 
-（主控板的例子，Arduino，micro:bit，电脑的CPU等）
+![](https://cn.bing.com/th?id=OIP.EdsfIDrXupul8tVKNuNHuwHaHa&pid=Api&rs=1&p=0)
 
 输入（input device/sensor），是指可以将环境的变化转变成主控板可以处理的电压电流信号的设备，例如光敏传感器，使用半导体的光敏电阻将环境的光的强度变成电压信号。
 （传感器的照片）
