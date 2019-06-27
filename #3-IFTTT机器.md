@@ -12,6 +12,8 @@ IFTTT是If this then that的缩写，IFTTT机器是指一个以单片机主控�
 ![](https://cn.bing.com/th?id=OIP.EdsfIDrXupul8tVKNuNHuwHaHa&pid=Api&rs=1&p=0)
 
 输入（input device/sensor），是指可以将环境的变化转变成主控板可以处理的电压电流信号的设备，例如光敏传感器，使用半导体的光敏电阻将环境的光的强度变成电压信号。
+
+![](https://ae01.alicdn.com/kf/HTB1lVY2QVXXXXcBXXXXq6xXFXXXL/Ultimate-37-in-1-Sensor-Modules-Kit-for-Arduino-Raspberry-Pi-MCU-Education-User.jpg)
 （传感器的照片）
 
 输出（output device/actuator），是指可以将电能转化成其他影响环境的动作，例如LED点阵，还有舵机等等的。
