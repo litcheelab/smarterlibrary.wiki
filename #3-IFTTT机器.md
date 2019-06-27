@@ -17,6 +17,8 @@ IFTTT是If this then that的缩写，IFTTT机器是指一个以单片机主控�
 （传感器的照片）
 
 输出（output device/actuator），是指可以将电能转化成其他影响环境的动作，例如LED点阵，还有舵机等等的。
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Micro_servo.jpg/1200px-Micro_servo.jpg)
 （制动器的照片）
 
 练习：
