@@ -27,6 +27,7 @@ IFTTT是If this then that的缩写，IFTTT机器是指一个以单片机主控�
 
 ### makecode环境：blink 101
 
+![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/display-your-name-on-micro-bit-using-micro-python/Images/microbit-overview-min.png)
 熟悉[micro:bit在线编辑器（online editor）](https://makecode.microbit.org/)的环境，完成一个最基础的blink 101的程序的功能实现。
 
 练习：
