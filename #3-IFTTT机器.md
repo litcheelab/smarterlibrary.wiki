@@ -27,7 +27,7 @@ IFTTT是If this then that的缩写，IFTTT机器是指一个以单片机主控�
 
 ### makecode环境：blink 101
 
-熟悉makecode的环境，完成一个最基础的blink 101的程序的功能实现。
+熟悉[micro:bit在线编辑器（online editor）](https://makecode.microbit.org/)的环境，完成一个最基础的blink 101的程序的功能实现。
 
 练习：
 1. 实现blink 101小动画
